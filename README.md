@@ -1,2 +1,3 @@
-# E-Commerce-product-page
-A simple and responsive E-commerce Product Page built to showcase products attractively with details, pricing, and “Add to Cart” functionality. Designed with a clean UI/UX and modern layout to simulate a real online shopping experience.
+#Pulsepoint-Digital Health Record management
+An ASHA-worker-friendly rural healthcare application designed for health screening, patient management, digital health records, and follow-up tracking. Focused on improving rural healthcare accessibility through a simple, user-friendly interface
+
